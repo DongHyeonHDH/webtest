@@ -1,36 +1,36 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>소개 | 황동현</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&display=swap" rel="stylesheet">
+    <script>tailwind.config = { darkMode: 'class' }</script>
     <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&display=swap');
         body { font-family: 'Noto Sans KR', sans-serif; }
     </style>
 </head>
-<body class="bg-amber-50 text-stone-900">
+<body class="bg-amber-50 dark:bg-stone-950 text-stone-900 dark:text-stone-100 transition-colors duration-300">
 
-    <nav class="bg-white border-b border-amber-100 sticky top-0 z-50">
+    <nav class="bg-white dark:bg-stone-900 border-b border-amber-100 dark:border-stone-800 sticky top-0 z-50">
         <div class="max-w-4xl mx-auto px-6 py-4 flex items-center justify-between">
-            <a href="index.html" class="text-xl font-bold text-amber-950">황동현</a>
-            <div class="hidden md:flex space-x-8 text-stone-600">
-                <a href="index.html" class="hover:text-amber-900 transition">홈</a>
-                <a href="about.html" class="text-amber-900 font-bold border-b-2 border-amber-900 transition">소개</a>
-                <a href="interests.html" class="hover:text-amber-900 transition">취미/라이프</a>
-                <a href="contact.html" class="hover:text-amber-900 transition">연락처</a>
+            <a href="index.html" class="text-xl font-bold text-amber-950 dark:text-amber-400">황동현</a>
+            <div class="hidden md:flex items-center space-x-8 text-stone-600 dark:text-stone-400">
+                <a href="index.html" class="hover:text-amber-900 dark:hover:text-amber-400 transition">홈</a>
+                <a href="about.html" class="text-amber-900 dark:text-amber-400 font-bold border-b-2 border-amber-900 dark:border-amber-400 transition">소개</a>
+                <a href="interests.html" class="hover:text-amber-900 dark:hover:text-amber-400 transition">취미/라이프</a>
+                <a href="contact.html" class="hover:text-amber-900 dark:hover:text-amber-400 transition">연락처</a>
+                <button id="theme-toggle" class="p-2 rounded-full bg-amber-100 dark:bg-stone-800 text-amber-900 dark:text-amber-300 transition">
+                    <span id="theme-icon">🌙</span>
+                </button>
             </div>
-            <button id="menu-btn" class="md:hidden text-stone-600 focus:outline-none">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
-                </svg>
-            </button>
+            <button id="menu-btn" class="md:hidden text-stone-600 dark:text-stone-400"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg></button>
         </div>
-        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-amber-100">
-            <div class="flex flex-col p-6 space-y-4 text-stone-600">
+        <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-stone-900 border-b border-amber-100 dark:border-stone-800">
+            <div class="flex flex-col p-6 space-y-4 text-stone-600 dark:text-stone-400">
                 <a href="index.html">홈</a>
-                <a href="about.html" class="text-amber-900 font-bold">소개</a>
+                <a href="about.html" class="text-amber-900 dark:text-amber-400 font-bold">소개</a>
                 <a href="interests.html">취미/라이프</a>
                 <a href="contact.html">연락처</a>
             </div>
@@ -39,27 +39,29 @@
 
     <main class="max-w-4xl mx-auto py-16 px-6">
         <header class="mb-12">
-            <h1 class="text-4xl font-bold text-amber-950">About Me</h1>
-            <p class="text-stone-600 mt-4">어떤 사람인지 궁금해할 동기들을 위해 저를 조금 더 보여드릴게요.</p>
+            <h1 class="text-4xl font-bold text-amber-950 dark:text-amber-400">About Me</h1>
+            <p class="text-stone-600 dark:text-stone-400 mt-4">어떤 사람인지 궁금해할 동기들을 위해 저를 조금 더 보여드릴게요.</p>
         </header>
 
-        <section class="bg-white p-10 rounded-3xl shadow-sm border border-amber-100">
-            <h2 class="text-2xl font-bold text-amber-950 mb-6">안녕하세요, 황동현입니다!</h2>
-            <div class="text-lg leading-relaxed text-stone-700 space-y-4">
+        <section class="bg-white dark:bg-stone-800 p-10 rounded-3xl shadow-sm border border-amber-100 dark:border-stone-700">
+            <h2 class="text-2xl font-bold text-amber-950 dark:text-white mb-6">안녕하세요, 황동현입니다!</h2>
+            <div class="text-lg leading-relaxed text-stone-700 dark:text-stone-300 space-y-4">
                 <p>저는 <strong>1998년생</strong>이며, 활기찬 도시 <strong>대구</strong>에서 왔습니다.</p>
-                <p>대구의 뜨거운 열정만큼이나, 새로운 사람들과 함께하고 학업에 몰입하는 시간을 무척 좋아합니다. 앞으로 1년간 동기 여러분과 함께 든든한 시너지를 내며 즐거운 추억을 쌓고 싶습니다.</p>
+                <p>대구의 뜨거운 열기만큼이나, 새로운 사람들과 함께하고 학업에 몰입하는 시간을 무척 좋아합니다. 앞으로 1년간 동기 여러분과 함께 든든한 시너지를 내며 즐거운 추억을 쌓고 싶습니다.</p>
             </div>
         </section>
     </main>
 
-    <footer class="py-10 text-center text-stone-500 text-sm bg-amber-50">
-        &copy; 2026 Hwang Donghyeon. All Rights Reserved.
-    </footer>
-
     <script>
         const menuBtn = document.getElementById('menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
-        menuBtn.addEventListener('click', () => { mobileMenu.classList.toggle('hidden'); });
+        const themeToggle = document.getElementById('theme-toggle');
+        const themeIcon = document.getElementById('theme-icon');
+        menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        themeToggle.addEventListener('click', () => {
+            document.documentElement.classList.toggle('dark');
+            themeIcon.innerText = document.documentElement.classList.contains('dark') ? '☀️' : '🌙';
+        });
     </script>
 </body>
 </html>
