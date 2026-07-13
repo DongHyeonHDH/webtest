@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>연락처 | 황동현</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&display=swap');
+        body { font-family: 'Noto Sans KR', sans-serif; }
+        .active-link {
+            color: #78350f; /* Amber-900 */
+            font-weight: 700;
+            border-bottom: 2px solid #78350f;
+        }
+    </style>
+</head>
+<body class="bg-amber-50 text-stone-900">
+
+    <nav class="bg-white border-b border-amber-100 sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="text-xl font-bold text-amber-950">황동현</a>
+            <div class="hidden md:flex space-x-8 text-stone-600">
+                <a href="index.html" class="hover:text-amber-900 transition">홈</a>
+                <a href="about.html" class="hover:text-amber-900 transition">소개</a>
+                <a href="interests.html" class="hover:text-amber-900 transition">취미/라이프</a>
+                <a href="contact.html" class="hover:text-amber-900 transition active-link">연락처</a>
+            </div>
+            <button id="menu-btn" class="md:hidden text-stone-600 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-amber-100">
+            <div class="flex flex-col p-6 space-y-4 text-stone-600">
+                <a href="index.html">홈</a>
+                <a href="about.html">소개</a>
+                <a href="interests.html">취미/라이프</a>
+                <a href="contact.html" class="active-link">연락처</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-4xl mx-auto py-16 px-6">
+        <header class="mb-12">
+            <h1 class="text-4xl font-bold text-amber-950">Contact</h1>
+            <p class="text-stone-600 mt-4">궁금한 점이 있거나, 함께하고 싶은 이야기가 있다면 언제든 연락주세요.</p>
+        </header>
+
+        <section class="bg-white p-10 rounded-3xl shadow-sm border border-amber-100 max-w-lg mx-auto md:mx-0">
+            <div class="space-y-8">
+                <div>
+                    <h3 class="text-sm font-bold text-amber-900 uppercase tracking-widest mb-2">이메일</h3>
+                    <p class="text-xl font-medium text-stone-800">aaabbb4202@naver.com</p>
+                </div>
+                <div>
+                    <h3 class="text-sm font-bold text-amber-900 uppercase tracking-widest mb-2">전화번호</h3>
+                    <p class="text-xl font-medium text-stone-800">010-9981-4202</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-10 text-center text-stone-500 text-sm bg-amber-50">
+        &copy; 2026 Hwang Dong-hyun. All Rights Reserved.
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
