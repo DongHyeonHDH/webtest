@@ -5,14 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>연락처 | 황동현</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&display=swap" rel="stylesheet">
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&display=swap');
         body { font-family: 'Noto Sans KR', sans-serif; }
-        .active-link {
-            color: #78350f; /* Amber-900 */
-            font-weight: 700;
-            border-bottom: 2px solid #78350f;
-        }
     </style>
 </head>
 <body class="bg-amber-50 text-stone-900">
@@ -24,7 +19,7 @@
                 <a href="index.html" class="hover:text-amber-900 transition">홈</a>
                 <a href="about.html" class="hover:text-amber-900 transition">소개</a>
                 <a href="interests.html" class="hover:text-amber-900 transition">취미/라이프</a>
-                <a href="contact.html" class="hover:text-amber-900 transition active-link">연락처</a>
+                <a href="contact.html" class="text-amber-900 font-bold border-b-2 border-amber-900 transition">연락처</a>
             </div>
             <button id="menu-btn" class="md:hidden text-stone-600 focus:outline-none">
                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -37,7 +32,7 @@
                 <a href="index.html">홈</a>
                 <a href="about.html">소개</a>
                 <a href="interests.html">취미/라이프</a>
-                <a href="contact.html" class="active-link">연락처</a>
+                <a href="contact.html" class="text-amber-900 font-bold">연락처</a>
             </div>
         </div>
     </nav>
@@ -69,10 +64,7 @@
     <script>
         const menuBtn = document.getElementById('menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
-
-        menuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
+        menuBtn.addEventListener('click', () => { mobileMenu.classList.toggle('hidden'); });
     </script>
 </body>
 </html>
