@@ -3,62 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>황동현 | 1년간의 든든한 동기</title>
+    <title>황동현 | 홈</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&display=swap');
         body { font-family: 'Noto Sans KR', sans-serif; }
+        .active-link {
+            color: #78350f; /* Amber-900 */
+            font-weight: 700;
+            border-bottom: 2px solid #78350f;
+        }
     </style>
 </head>
 <body class="bg-amber-50 text-stone-900">
 
-    <!-- Hero Section -->
-    <header class="min-h-screen flex flex-col items-center justify-center p-6 text-center bg-white border-b border-amber-100">
-        <h1 class="text-4xl md:text-6xl font-bold mb-6 text-amber-950">
-            "무거운 무게를 즐기고,<br>학업도 든든하게! 황동현입니다."
+    <nav class="bg-white border-b border-amber-100 sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="text-xl font-bold text-amber-950">황동현</a>
+            <div class="hidden md:flex space-x-8 text-stone-600">
+                <a href="index.html" class="hover:text-amber-900 transition active-link">홈</a>
+                <a href="about.html" class="hover:text-amber-900 transition">소개</a>
+                <a href="interests.html" class="hover:text-amber-900 transition">취미/라이프</a>
+                <a href="contact.html" class="hover:text-amber-900 transition">연락처</a>
+            </div>
+            <button id="menu-btn" class="md:hidden text-stone-600 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-amber-100">
+            <div class="flex flex-col p-6 space-y-4 text-stone-600">
+                <a href="index.html" class="active-link">홈</a>
+                <a href="about.html">소개</a>
+                <a href="interests.html">취미/라이프</a>
+                <a href="contact.html">연락처</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-white min-h-[70vh] flex flex-col items-center justify-center p-6 text-center border-b border-amber-100">
+        <h1 class="text-4xl md:text-6xl font-bold mb-6 text-amber-950 leading-tight">
+            "무거운 무게는 거뜬히,<br>학업도 든든하게! 황동현입니다."
         </h1>
-        <p class="text-xl text-stone-700 max-w-2xl">
-            앞으로 1년간, 동기 여러분과 함께 시간을 채워가고 싶습니다.
+        <p class="text-xl text-stone-700 max-w-2xl mb-8">
+            앞으로 1년간, 동기 여러분과 함께 든든한 시간을 채워가고 싶습니다.
         </p>
+        <a href="about.html" class="bg-amber-900 text-amber-50 px-8 py-3 rounded-full font-bold hover:bg-amber-950 transition">
+            더 알아보기
+        </a>
     </header>
 
-    <!-- Content Section -->
-    <main class="max-w-4xl mx-auto py-16 px-6 space-y-12">
-        
-        <!-- Energy Section -->
-        <section class="bg-white p-8 rounded-3xl shadow-sm border border-amber-100">
-            <h2 class="text-3xl font-bold mb-8 border-l-4 border-amber-900 pl-4">스트레스 제로, 헬스 매니아</h2>
-            <p class="text-lg leading-relaxed text-stone-700">
-                저는 오래 앉아 있다가 답답함이 몰려오면 몸을 움직이는 것으로 에너지를 전환합니다. <br>
-                횟수보다는 고중량! 한번을 해도 제대로 몰입하는 실전형 인재입니다. <br>
-                운동으로 다져진 체력으로, 학업도 고중량처럼 든든하게 해내겠습니다.
-            </p>
-        </section>
-
-        <!-- Taste Section -->
-        <section class="bg-white p-8 rounded-3xl shadow-sm border border-amber-100">
-            <h2 class="text-3xl font-bold mb-8 border-l-4 border-amber-900 pl-4">취향의 발견, 롯데리아</h2>
-            <p class="text-lg leading-relaxed text-stone-700">
-                실망 없는 선택을 즐깁니다. 제가 패스트푸드 중 롯데리아를 고집하는 이유죠. <br>
-                언제나 참신한 신메뉴로 저를 자극하는 그곳처럼, <br>
-                저도 동기 여러분께 늘 새로운 영감을 주는 친구가 되고 싶습니다.
-            </p>
-        </section>
-
-        <!-- CTA Section -->
-        <section class="bg-amber-900 text-amber-50 p-10 rounded-3xl text-center shadow-lg">
-            <h3 class="text-2xl font-bold mb-4">1년간 잘 부탁드립니다!</h3>
-            <p class="mb-6">함께 수업 듣는 동기 여러분, 언제든 편하게 말 걸어주세요. <br> 든든한 에너지가 필요할 때, 제가 함께하겠습니다.</p>
-            <button class="bg-white text-amber-900 px-8 py-3 rounded-full font-bold hover:bg-amber-50 transition">
-                연락하기
-            </button>
-        </section>
-
-    </main>
-
-    <footer class="py-10 text-center text-stone-500 text-sm">
-        &copy; 2026 Hwang Donghyeon. All Rights Reserved.
+    <footer class="py-10 text-center text-stone-500 text-sm bg-amber-50">
+        &copy; 2026 Hwang Dong-hyun. All Rights Reserved.
     </footer>
 
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
 </body>
 </html>
